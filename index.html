@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 2nd Anniversary Mi Eka<333</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kalam:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== LOADING / ENVELOPE GATE ===================== -->
+  <div id="gate" class="gate">
+    <div class="gate-sky">
+      <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span>
+      <span class="star s4"></span><span class="star s5"></span><span class="star s6"></span>
+      <span class="star s7"></span><span class="star s8"></span>
+
+      <!-- Scorpio constellation -->
+      <svg class="constellation" viewBox="0 0 700 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <g class="constellation-lines">
+          <path d="M 150 60 L 120 95 L 165 130 L 205 175 L 240 225 L 275 275 L 300 330 L 320 385 L 345 430 L 375 465 L 410 490 L 445 500 L 480 495" />
+          <path d="M 120 95 L 70 75" />
+          <path d="M 165 130 L 120 150" />
+          <path d="M 480 495 L 505 470" />
+        </g>
+        <g class="constellation-stars">
+          <circle cx="150" cy="60"  r="3.4" />
+          <circle cx="70"  cy="75"  r="2.2" />
+          <circle cx="120" cy="95"  r="3" />
+          <circle cx="120" cy="150" r="2.2" />
+          <circle cx="165" cy="130" r="3" />
+          <circle cx="205" cy="175" r="3" />
+          <circle cx="240" cy="225" r="4.2" class="constellation-star--bright" />
+          <circle cx="275" cy="275" r="2.6" />
+          <circle cx="300" cy="330" r="2.6" />
+          <circle cx="320" cy="385" r="2.4" />
+          <circle cx="345" cy="430" r="2.6" />
+          <circle cx="375" cy="465" r="2.6" />
+          <circle cx="410" cy="490" r="2.4" />
+          <circle cx="445" cy="500" r="2.6" />
+          <circle cx="480" cy="495" r="3" />
+          <circle cx="505" cy="470" r="2.2" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="envelope-wrap">
+      <p class="gate-eyebrow">:3</p>
+
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter" id="peekLetter">
+          <br>
+          <p class="peek-line">happy anniversary,</p>
+          <p class="peek-line peek-name">my love<333</p>
+        </div>
+        <div class="envelope-flap"></div>
+        <div class="wax-seal" id="waxSeal">
+          <svg viewBox="0 0 100 100" width="46" height="46">
+            <path d="M50 8 L58 30 L82 22 L66 42 L92 50 L66 58 L82 78 L58 70 L50 92 L42 70 L18 78 L34 58 L8 50 L34 42 L18 22 L42 30 Z" fill="currentColor"/>
+          </svg>
+        </div>
+      </div>
+
+      <p class="gate-hint" id="gateHint">tap the seal to open</p>
+      <div class="progress-track" id="progressTrack" hidden>
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SCRAPBOOK ===================== -->
+  <div id="book" class="book" aria-hidden="true">
+
+    <!-- floating paper texture / doodles -->
+    <div class="paper-grain"></div>
+
+    <!-- ---------- Cover / Hero ---------- -->
+    <header class="page cover">
+      <div class="tape tape-top-left"></div>
+      <div class="tape tape-top-right"></div>
+      <p class="cover-eyebrow">MINI SCRAPBOOK</p>
+      <h1 class="cover-title">Eka and Aiah<br>Archives</h1>
+      <p class="cover-sub">Every day with you is a perfect day:]</p>
+      <div class="cover-meta">
+        <span id="counterYears">2</span> years, give or take a few silly filters
+      </div>
+      <button class="scroll-cue" id="scrollCue" aria-label="scroll down">
+        <span></span> Scroll:DDD
+      </button>
+    </header>
+
+    <!-- ---------- Corkboard timeline ---------- -->
+    <main class="corkboard">
+      <svg class="yarn" id="yarnSvg" viewBox="0 0 1000 2600" preserveAspectRatio="none" aria-hidden="true">
+        <path id="yarnPath" d="M 500 40 L 500 40" />
+      </svg>
+
+     
+
+      <!-- Entry 1 -->
+      <section class="entry entry-left" data-pin="01">
+        <figure class="polaroid rot-2">
+          <div class="pin"></div>
+          <div class="tape tape-b"></div>
+          <img src="images/photo-cheek-closeup.jpg" alt="Close up selfie, a cheek kiss">
+          <figcaption>Sudden kisses<span>Ikaw lang nakatingin sa camera hehe</span></figcaption>
+        </figure>
+        <div class="note note--right">
+          <p>Me just love kissing you a lot din 'di dahil mahilig ka sa kisses but more on because I love you and I love giving you kisses din. Dami nating picture na magulo dahil puro ganitong typa shots lagi HAAHAHAHAHHA I love you so much mi ekaaaa MWAHHHHHHHHH *Kiss ulit yan na biglaan*</p>
+        </div>
+      </section>
+
+      <!-- Entry 2 -->
+      <section class="entry entry-right" data-pin="02">
+        <figure class="polaroid rot-4">
+          <div class="pin"></div>
+          <div class="tape tape-a"></div>
+          <img src="images/photo-fork-kiss.jpg" alt="A kiss on the cheek at a restaurant, fork in hand">
+          <figcaption>FROOOYOOOOOO<span>Napatikim lang naaddict na</span></figcaption>
+        </figure>
+        <div class="note note--left">
+          <p>Ahh yes AHAHAHAHAHA grabe tinikman lang nun naadik na lalo na sa matcha tas may mangga. Ur so adorable tlga when it comes to food lalo na when you do that lil dance when u eat and gusto or masarap ung food which honestly makes me fall inlove with you more everytime. Parang same lang this pala sa pastil natikman lang naadik na pero wala pa tayo pic nun HAAHAHAHAHHA</p>
+        </div>
+      </section>
+
+      
+
+      <!-- Entry 3 -->
+      <section class="entry entry-left" data-pin="03">
+        <figure class="polaroid rot-3">
+          <div class="pin"></div>
+          <div class="tape tape-a"></div>
+          <img src="images/photo-boba.jpg" alt="Two people holding up boba drinks and smiling">
+          <figcaption>Me kisses you<span>Adik ka po kasi sa kiss</span></figcaption>
+        </figure>
+        <div class="note note--right">
+          <p>I think ito ung sisig sa KFC tho ang ano here is me suddenly kissing you like that in random times/places hehe since I know how much you love kisses kaya I try to kiss you as much as I can para alam mo na ikaw lang lagi nasa isip ko and ikaw lang lagi kong ikikiss Mwahhhhhhh:*</p>
+        </div>
+      </section>
+
+      <!-- Entry 4 -->
+      <section class="entry entry-right" data-pin="04">
+        <figure class="polaroid rot--3">
+          <div class="pin"></div>
+          <div class="tape tape-a"></div>
+          <img src="images/photo-banana.jpg" alt="A blurry, filtered video call with a banana face filter">
+          <figcaption>BANANAAAAAAA<span>Pakibasa na lang sa minion voice AHAHAHAHAH</span></figcaption>
+        </figure>
+        <div class="note note--left">
+          <p>This naman is very memorable sakin kasi me saw how happy u r maging saging AHAHAHAHAHAAHHAAHAHAH which I find really adorable and naalala ko laging ayan na lang inuupdate mo sakin nun instead of normal photos which I really love din medjo miss ko na tuloy hayst. My kiss lover banana</p>
+        </div>
+      </section>
+
+      <!-- Entry 5 -->
+      <section class="entry entry-left" data-pin="05">
+        <figure class="polaroid rot--2 wide">
+          <div class="pin"></div>
+          <div class="tape tape-b"></div>
+          <img src="images/photo-minecraft.png" alt="Two Minecraft characters in a snowy biome at dusk">
+          <figcaption>First Minecraft Server<span>Photo of us with Argos and other animals</span></figcaption>
+        </figure>
+        <div class="note note--right">
+          <p>Since we played minecraft and napanood ung mga Saga you always told me na you wanted Argos to be our future pet which I really love the idea din and even alaga natin siya sa mc tho sad na namatay siya sa tp sorry poT^T Pero this is really memorable din sakin since ito picture nung first server natin</p>
+        </div>
+      </section>
+    </main>
+
+    
+    <!-- ---------- The Letter ---------- -->
+    <section class="letter-page">
+      <div class="tape tape-top-left"></div>
+      <div class="tape tape-top-right"></div>
+      <h2 class="letter-title">Mwahhhhhhh</h2>
+      <p class="letter-sub">Readwell me hope you have sounds on:D</p>
+
+      <div class="letter-paper">
+        <p>To my kiss deprived Eka,</p>
+        <p>
+          HAPPY 2ND ANNIVERSARRYYYY ERIKA ESPERACION ANTONIOOO RAHHHHHHHHHHHHHHHHHHHHHHHHHH Me is very happy to be with you tho me never knew na aabot pa to dito knowing our rough past because of you yet you stayed:( Okay sorry na agad di kita binati ng 12:00 me wanna make it seem na nakalimutan ko siya since kakapahinga ko lang and dapat ginawa ko to nung weekend if di nahospital hehe mwahhhhh:> Okay medjo nablanko me AHAHHAAHHAAH. July 7, 2024 when I met you online sa ome nun, me was really not looking for someone permanent or anything like this, me is just hoping like little kwentuhan and like after a few days ibloblock ako like the usual pero u listened to everything so dearly and genuinely and like ur so adorable maskin di pa kita nakikita dun ket simple gestures mo sa chat me really like na agad nun nakwento nga kita agad kay mama eh alam ko nasabi ko un sayo. Well fast forward to today 2 years na nga pero mas matanda ka pa din sakin kahit umabot pa tayo ng 100 years so that's that forever ka ng magiging mahilig sa mas bata sayo. Since then tingin ko sayo until now and someone who is so pure and angelic like ewan ko ba me never saw anyone na as or at least near as lovely as you eh kaya ayun tsaka I really love those eyes of yours whenever you look at something/someone you love sobrang obvious eh so sparkly and lovely haysttttt Mwahhhhh:* 
+        </p>
+        <p>
+          I'm so grateful na I have you in my life as my partner and not anyone else cuz I really think ur the best out there na eh and you're still getting a lot better which is like woah:0000 I wanna be with you until the very end and me hope that the future ahead of us wont be too harsh para satin maskin nasa Pilipinas tayo. Idk how much more to say that I love you in a letter. I just love you too much to the point that I notice every single detail sayo even the atmosphere around you when you're off or like something happened. I love you too much to the point na nakabisado ko na din fav spots mo to eat sisig HAAHAHAH grabe pwede ka ng maging professional sisig hunter eh. I love you too much that me started watching and knowing about the stuff that you're interested in maskin wala or malayo interest ko doon dati. I just love you too much na every time may ginagawa me naalala kita like what if kasama kita or anong gagawin mo pag ganito or like magugustuhan mo to or ganito gusto mo. hayyyyy hirap noh pag crush mo ako? ganun tlga HAAHAHHAHAHAHAHA. I always include you in my prayers na din and wishes for us to have a bright future together, wala eh ikaw na gusto ko kasama hanggang kung kailanman AHAHAHAHAHA I love you to the moon and back mi ekaaaa I love you so so muchhhhh MWAHHHHHHHHHHHHHHHHHH
+        </p>
+        <p>
+          Me wanna spend my whole eternity with you:>
+        </p>
+        <p class="letter-sign">your lover,<br><span>aiah</span></p>
+      </div>
+
+      <div class="footer-doodle">
+        <p>Happy Anniversary. And more to come:]]</p>
+      </div>
+
+      <div class="keepsake">
+        <a class="playlist-link" href="https://open.spotify.com/playlist/6NzjNAimLYLqSFyb30vWHs?si=e273d2160cd945a2&pt=7a6b10427a141d1295722b76338fd21f" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm4.59 14.4a.62.62 0 01-.86.21c-2.36-1.44-5.33-1.77-8.82-.97a.63.63 0 11-.28-1.22c3.82-.87 7.1-.5 9.75 1.12.3.18.39.57.21.86zm1.22-2.72a.78.78 0 01-1.07.26c-2.7-1.66-6.82-2.14-10.02-1.17a.78.78 0 01-.45-1.49c3.65-1.1 8.19-.57 11.28 1.32.37.23.49.72.26 1.08zm.1-2.83c-3.24-1.92-8.6-2.1-11.7-1.16a.93.93 0 11-.54-1.78c3.56-1.08 9.47-.87 13.2 1.34a.93.93 0 11-.96 1.6z"/></svg>
+          Spotify Playlist for you:>
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ===================== COZY MUSIC PLAYER ===================== -->
+  <div class="music-player" id="musicPlayer" aria-hidden="true">
+    <div class="music-art" id="spotify-embed" aria-hidden="true"></div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+<script src="https://open.spotify.com/embed/iframe-api/v1"></script>
+</body>
+</html>
